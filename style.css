@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 95vw;
+    margin: 3vh;
+
+}
+
+header {
+    height: 97vh;
+    width: 95vw;
+    background-image: url(https://hivefinance.group/wp-content/uploads/2022/06/c2@2x-1030x500.jpg);
+    background-size: cover;
+
+}
+
+.navbar {
+    height: 10%;
+    width: 100;
+    color: rgb(255 255 255);
+    font-size: 10px;
+    margin-top: 20px;
+
+}
+
+.n1 {
+    display: flex;
+    cursor: pointer;
+    justify-content: end;
+    gap: 30px;
+    color: rgb(255 255 255);
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+.nlogo {
+    color: rgb(255 255 255);
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.n1>button {
+    height: 40px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(255 255 255);
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: 100;
+    color: rgb(255 255 255);
+}
+
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1;
+    font-size: 3.75rem;
+    color: rgb(255 255 255);
+    height: 90%;
+}
+
+.textart {
+    padding-top: 10%;
+    font-size: 2rem;
+    line-height: 1;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    line-height: 1;
+    transform: translate();
+}
+
+.artical {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(245 247 246);
+}
+
+.bar {
+    height: 4px;
+    width: 70px;
+    background-color: black;
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+    border-color: #e5e7eb;
+}
+
+.maincard {
+    display: flex;
+    height: 97vh;
+    width: 95vw;
+    justify-content: space-around;
+    padding-top: 3%;
+}
+
+.card {
+    height: 85%;
+    width: 25%;
+    box-shadow: 0 25px 50px -12px #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-content .bar {
+    transform: translate(100%);
+}
+
+.card-image {
+    object-fit: cover;
+    height: 60%;
+    width: 100%;
+    padding-bottom: 70px;
+}
+
+.about {
+    height: 100vh;
+    width: 100%;
+}
+
+.aboutImg {
+    width: 50%;
+    height: calc(100% - 40px);
+    background-image: url(https://images.unsplash.com/photo-1621849400072-f554417f7051?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    margin: 20px;
+}
+
+.about {
+    display: flex;
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.aboutdisp {
+    padding-top: 10%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.aboutdisp>h1 {
+    margin: 5%;
+}
+
+.discription {
+    padding-top: 50px;
+}
+
+.subscribe {
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #e5e7eb;
+}
+
+.subscribe>h1 {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.subscribe>h2 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.subscribe>input {
+    padding: 0.75rem 4rem;
+    border: none;
+    margin: 10px;
+}
+
+.subscribe>button {
+    padding: 0.75rem 4rem;
+}
+
+footer {
+    height: 40vh;
+    width: 100%;
+    text-transform: uppercase;
+
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    padding: 0px 20%;
+    align-items: center;
+
+}
+.links{
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    gap: 30px;
+    color: #000000;
+    text-decoration: none;
+    font-size: 1rem;
+}
